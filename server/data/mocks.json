@@ -1,0 +1,8 @@
+{
+  "orders": [
+    { "id": 1, "status": "cooking", "courier": { "lat": 55.75, "lng": 37.61 } }
+  ],
+  "menu": [
+    { "id": 1, "name": "Маргарита", "price": 800, "image": "/pizzas/margarita.jpg" }
+  ]
+}
